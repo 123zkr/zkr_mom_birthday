@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router'
 import confetti from 'canvas-confetti'
-import { memories, person, reasons, scrapbook, timeline, wishes } from '../data/siteData'
+import { person, reasons, scrapbook, timeline, wishes } from '../data/siteData'
 import '../Scrapbook.css'
 
 /* --------------------------------------------------------------------------
@@ -64,17 +64,17 @@ const SECTIONS = {
     subtitle: '故意贴得歪歪斜斜的手账照片，每一张都是珍贵的记忆。',
   },
   timeline: {
-    kicker: '02 — 岁月印记',
+    kicker: '01 — 岁月印记',
     title: '时光里的温暖瞬间',
     subtitle: '沿着时间线，重温您一路守护我们的温柔岁月。',
   },
   reasons: {
-    kicker: '03 — 心底的话',
+    kicker: '02 — 心底的话',
     title: '为什么您是世界上最好的妈妈',
     subtitle: '点击翻转每张卡片，看看背面藏着什么悄悄话。',
   },
   wishJar: {
-    kicker: '04 — 生日许愿',
+    kicker: '03 — 生日许愿',
     title: '妈妈的生日许愿瓶',
     subtitle: '点击抽取一条专属祝福，愿您岁岁平安、天天开心。',
     button: '抽取生日祝福',
@@ -82,7 +82,7 @@ const SECTIONS = {
     ariaLabel: '抽取一条生日祝福',
   },
   stickers: {
-    kicker: '05 — 贴纸小墙',
+    kicker: '04 — 贴纸小墙',
     title: '送给您的小美好贴纸',
     subtitle: '鲜花、星星、蝴蝶，还有可可爱爱的小猫咪，都送给您。',
   },
@@ -350,49 +350,6 @@ const Scrapbook = () => {
           <span className="hero-scribble">永远爱您</span>
         </div>
       </header>
-
-      <section className="scrapbook-section" aria-labelledby="memories-title">
-        <span id="memories" className="scrapbook-anchor" aria-hidden="true"></span>
-        <SectionHeading id="memories-title" {...SECTIONS.memories} />
-
-        <div className="memory-grid">
-          {memories.map((memory, index) => (
-            <div
-              className="memory-cell"
-              key={`${memory.title}-${index}`}
-              data-reveal
-              style={{ '--delay': `${index * 70}ms` }}
-            >
-              <figure
-                className="memory-card"
-                style={{ '--rotate': `${MEMORY_ROTATIONS[index % MEMORY_ROTATIONS.length]}deg` }}
-              >
-                <img className="memory-tape" src={TAPE[index % TAPE.length]} alt="" aria-hidden="true" />
-                <img
-                  className="memory-sticker"
-                  src={MEMORY_STICKERS[index % MEMORY_STICKERS.length]}
-                  alt=""
-                  aria-hidden="true"
-                  loading="lazy"
-                />
-                <div className="memory-photo">
-                  <img
-                    src={memory.image}
-                    alt={memory.imageAlt}
-                    style={{ objectFit: memory.imageFit }}
-                    loading="lazy"
-                  />
-                </div>
-                <figcaption>
-                  <span className="memory-date">{memory.date}</span>
-                  <h3>{memory.title}</h3>
-                  <p>{memory.caption}</p>
-                </figcaption>
-              </figure>
-            </div>
-          ))}
-        </div>
-      </section>
 
       <section className="scrapbook-section scrapbook-section--timeline" aria-labelledby="timeline-title">
         <span id="timeline" className="scrapbook-anchor" aria-hidden="true"></span>
