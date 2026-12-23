@@ -50,7 +50,6 @@ const STICKER_WALL = [
 ]
 
 const NAV_ITEMS = [
-  { id: 'memories', label: '珍贵回忆' },
   { id: 'timeline', label: '时光轴' },
   { id: 'reasons', label: '爱您的理由' },
   { id: 'wish-jar', label: '许愿瓶' },
