@@ -61,7 +61,7 @@ const SECTIONS = {
   memories: {
     kicker: '01 — 珍藏相册',
     title: '值得珍藏的点滴回忆',
-    subtitle: '故意贴得歪歪斜斜的手账照片，每一张都是家的温度。',
+    subtitle: '故意贴得歪歪斜斜的手账照片，每一张都是珍贵的记忆。',
   },
   timeline: {
     kicker: '02 — 岁月印记',
@@ -314,7 +314,7 @@ const Scrapbook = () => {
 
       <header className="scrapbook-hero">
         <div className="scrapbook-hero__copy">
-          <p className="scrapbook-eyebrow">属于我们的家庭记忆档案</p>
+          <p className="scrapbook-eyebrow">献给妈妈的专属记忆档案</p>
           <h1 className="scrapbook-title">
             <span>妈妈的</span>
             <em>时光手账</em>
