@@ -699,6 +699,11 @@ html {
     transform: rotateY(180deg);
 }
 
+.reason-card.is-flipped .reason-card__front {
+    opacity: 0;
+    pointer-events: none;
+}
+
 .reason-card__face {
     position: absolute;
     inset: 0;
@@ -737,11 +742,10 @@ html {
 
 .reason-card__back {
     transform: rotateY(180deg);
-    background:
-        radial-gradient(circle at 15% 15%, rgba(255, 255, 255, 0.16), transparent 45%),
-        linear-gradient(150deg, #9b1f2d, var(--wine));
+    background-color: #9b1f2d;
+    background-image: linear-gradient(150deg, #9b1f2d, #7a0c18);
     border-color: #6e0710;
-    color: #fff5e8;
+    color: #ffffff;
 }
 
 .reason-card__icon {
@@ -791,10 +795,12 @@ html {
 .reason-card__text {
     position: relative;
     z-index: 1;
-    font-family: "Dancing Script", cursive;
-    font-size: 1.16rem;
-    line-height: 1.45;
+    font-family: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    font-size: 1.08rem;
+    font-weight: 500;
+    line-height: 1.6;
     text-align: center;
+    color: #ffffff;
 }
 
 /* --------------------------------------------------------------------------
