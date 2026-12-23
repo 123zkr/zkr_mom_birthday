@@ -399,18 +399,14 @@ const Scrapbook = () => {
             const isFlipped = flippedCards.has(index)
 
             return (
-              <div
-                className={`reason-card${isFlipped ? ' is-flipped' : ''}`}
-                key={reason.front}
-                data-reveal
-                style={{ '--delay': `${index * 60}ms` }}
-              >
+              <div key={reason.front} data-reveal style={{ '--delay': `${index * 60}ms` }}>
+                <div className={`reason-card${isFlipped ? ' is-flipped' : ''}`}>
                 <button
                   type="button"
                   className="reason-card__button"
                   onClick={() => toggleReason(index)}
                   aria-pressed={isFlipped}
-                  aria-label={`${reason.front}. ${isFlipped ? reason.back : 'Reveal the note'}`}
+                  aria-label={`${reason.front}. ${isFlipped ? reason.back : '点击查看背面的话'}`}
                 >
                   <span className="reason-card__inner">
                     <span className="reason-card__face reason-card__front">
@@ -427,6 +423,7 @@ const Scrapbook = () => {
                     </span>
                   </span>
                 </button>
+                </div>
               </div>
             )
           })}
