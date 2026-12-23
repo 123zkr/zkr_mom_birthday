@@ -39,52 +39,52 @@ const MEMORY_ROTATIONS = [-3, 2.4, -1.6, 3, -2.2, 1.8]
 const STICKER_ROTATIONS = [-6, 4, -3, 6, -5, 3, -2, 5]
 
 const STICKER_WALL = [
-  { src: '/stickers/sticker-1.webp', caption: 'A rose for you' },
-  { src: '/stickers/sticker-2.webp', caption: 'One gold star' },
-  { src: '/stickers/sticker-3.webp', caption: 'Pressed flowers' },
-  { src: '/stickers/sticker-4.webp', caption: 'Paper heart' },
-  { src: '/stickers/sticker-5.webp', caption: 'A blue butterfly' },
-  { src: '/stickers/sticker-6.webp', caption: 'Lavender, just because' },
-  { src: '/stickers/cat-hugging.webp', caption: 'The two of us' },
-  { src: '/stickers/cat-glasses.webp', caption: 'Main-character energy' },
+  { src: '/stickers/sticker-1.webp', caption: '送给您一朵红玫瑰' },
+  { src: '/stickers/sticker-2.webp', caption: '闪闪发光的金星星' },
+  { src: '/stickers/sticker-3.webp', caption: '永不凋谢的干花束' },
+  { src: '/stickers/sticker-4.webp', caption: '折一颗爱心送给您' },
+  { src: '/stickers/sticker-5.webp', caption: '自由飞舞的蓝蝴蝶' },
+  { src: '/stickers/sticker-6.webp', caption: '温柔宁静的薰衣草' },
+  { src: '/stickers/cat-hugging.webp', caption: '温暖的大大拥抱' },
+  { src: '/stickers/cat-glasses.webp', caption: '永远可爱又时髦的妈妈' },
 ]
 
 const NAV_ITEMS = [
-  { id: 'memories', label: 'Memories' },
-  { id: 'timeline', label: 'Timeline' },
-  { id: 'reasons', label: 'Reasons' },
-  { id: 'wish-jar', label: 'Wish Jar' },
-  { id: 'sticker-wall', label: 'Stickers' },
+  { id: 'memories', label: '珍贵回忆' },
+  { id: 'timeline', label: '时光轴' },
+  { id: 'reasons', label: '爱您的理由' },
+  { id: 'wish-jar', label: '许愿瓶' },
+  { id: 'sticker-wall', label: '贴纸墙' },
 ]
 
 const SECTIONS = {
   memories: {
-    kicker: '01 — The archive',
-    title: 'Memories worth keeping',
-    subtitle: 'Pinned crooked on purpose, because perfect is boring.',
+    kicker: '01 — 珍藏相册',
+    title: '值得珍藏的点滴回忆',
+    subtitle: '故意贴得歪歪斜斜的手账照片，每一张都是家的温度。',
   },
   timeline: {
-    kicker: '02 — How we got here',
-    title: 'A timeline of little miracles',
-    subtitle: 'One line, a thousand tiny moments that led to today.',
+    kicker: '02 — 岁月印记',
+    title: '时光里的温暖瞬间',
+    subtitle: '沿着时间线，重温您一路守护我们的温柔岁月。',
   },
   reasons: {
-    kicker: '03 — The why',
-    title: 'Reasons you are impossible to forget',
-    subtitle: 'Tap a card. There is more love hiding on the other side.',
+    kicker: '03 — 心底的话',
+    title: '为什么您是世界上最好的妈妈',
+    subtitle: '点击翻转每张卡片，看看背面藏着什么悄悄话。',
   },
   wishJar: {
-    kicker: '04 — Make a wish',
-    title: 'The birthday wish jar',
-    subtitle: 'Draw a wish, close your eyes, and let the universe do the rest.',
-    button: 'Draw a wish',
-    buttonAgain: 'Draw another wish',
-    ariaLabel: 'Draw a birthday wish',
+    kicker: '04 — 生日许愿',
+    title: '妈妈的生日许愿瓶',
+    subtitle: '点击抽取一条专属祝福，愿您岁岁平安、天天开心。',
+    button: '抽取生日祝福',
+    buttonAgain: '再抽一条祝福',
+    ariaLabel: '抽取一条生日祝福',
   },
   stickers: {
-    kicker: '05 — The sticker wall',
-    title: 'A few more things I saved for you',
-    subtitle: 'Flowers, stars, butterflies, and two cats who clearly know what love is.',
+    kicker: '05 — 贴纸小墙',
+    title: '送给您的小美好贴纸',
+    subtitle: '鲜花、星星、蝴蝶，还有可可爱爱的小猫咪，都送给您。',
   },
 }
 
@@ -307,17 +307,17 @@ const Scrapbook = () => {
 
       <div className="scrapbook-bar">
         <Link className="scrapbook-back" to="/">
-          <span aria-hidden="true">←</span> Back home
+          <span aria-hidden="true">←</span> 返回首页
         </Link>
-        <span className="scrapbook-bar__note">For {person.name} · {person.birthday}</span>
+        <span className="scrapbook-bar__note">献给 {person.name} · {person.birthday}</span>
       </div>
 
       <header className="scrapbook-hero">
         <div className="scrapbook-hero__copy">
-          <p className="scrapbook-eyebrow">A little archive of us</p>
+          <p className="scrapbook-eyebrow">属于我们的家庭记忆档案</p>
           <h1 className="scrapbook-title">
-            <span>Our</span>
-            <em>Scrapbook</em>
+            <span>妈妈的</span>
+            <em>时光手账</em>
             <svg className="scrapbook-title__underline" viewBox="0 0 420 26" preserveAspectRatio="none" aria-hidden="true">
               <path d="M4 17C88 5 176 25 416 10" pathLength="1" />
             </svg>
@@ -347,7 +347,7 @@ const Scrapbook = () => {
           <img className="hero-sticker hero-sticker--rose" src="/stickers/sticker-1.webp" alt="" />
           <img className="hero-sticker hero-sticker--cat" src="/stickers/cat-glasses.webp" alt="" />
           <img className="hero-sticker hero-sticker--butterfly" src="/stickers/sticker-5.webp" alt="" />
-          <span className="hero-scribble">for you, always</span>
+          <span className="hero-scribble">永远爱您</span>
         </div>
       </header>
 
@@ -462,12 +462,12 @@ const Scrapbook = () => {
                         <ReasonIcon name={['smile', 'star', 'heart', 'flower', 'butterfly', 'sparkle'][index % 6]} />
                       </span>
                       <span className="reason-card__title">{reason.front}</span>
-                      <span className="reason-card__hint">Tap to open</span>
+                      <span className="reason-card__hint">点击翻看</span>
                     </span>
                     <span className="reason-card__face reason-card__back">
                       <span className="reason-card__quote" aria-hidden="true">“</span>
                       <span className="reason-card__text">{reason.back}</span>
-                      <span className="reason-card__hint">Tap to close</span>
+                      <span className="reason-card__hint">点击合上</span>
                     </span>
                   </span>
                 </button>
@@ -492,7 +492,7 @@ const Scrapbook = () => {
             </span>
 
             {wishIndex === -1 ? (
-              <p className="wish-slip wish-slip--empty">The jar is full of tiny wishes. Pick one.</p>
+              <p className="wish-slip wish-slip--empty">瓶子里装满了给您的祝福，点按钮抽一条吧。</p>
             ) : (
               <p className="wish-slip" key={wishKey}>
                 <span className="wish-slip__quote" aria-hidden="true">“</span>
@@ -504,7 +504,7 @@ const Scrapbook = () => {
               {wishButtonLabel}
             </button>
 
-            <span className="wish-count">{wishes.length} little wishes inside</span>
+            <span className="wish-count">{wishes.length} 条满满的祝福</span>
           </div>
         </div>
       </section>
@@ -529,7 +529,7 @@ const Scrapbook = () => {
 
       <footer className="scrapbook-footer">
         <p>{scrapbook.footer}</p>
-        <Link to="/" className="scrapbook-footer__link">Back home <span aria-hidden="true">→</span></Link>
+        <Link to="/" className="scrapbook-footer__link">返回首页 <span aria-hidden="true">→</span></Link>
       </footer>
     </main>
   )

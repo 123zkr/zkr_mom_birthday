@@ -69,12 +69,12 @@ const LoveLetter = () => {
             aria-label={`Open ${sender.name}'s letter for ${person.name}`}
             onClick={() => setOpenEnvelope(true)}
           >
-            <span className="munna heart-text">Open</span>
+            <span className="munna heart-text">拆开</span>
           </button>
           <div className="munna envelope-flap text-black relative">
             <div className="munna absolute left-1/2 top-[20%] -translate-x-1/2 flex items-center justify-center flex-col md:gap-y-2">
-              <span className="munna font-sriracha md:text-2xl text-lg">Envelope Of Love</span>
-              <span className="munna font-dancingScript md:text-3xl text-xl">Dear {person.name}</span>
+              <span className="munna font-sriracha md:text-2xl text-lg">温暖的祝福信封</span>
+              <span className="munna font-dancingScript md:text-3xl text-xl">亲爱的 {person.name}</span>
             </div>
           </div>
           <div className="munna envelope-folds">
@@ -101,7 +101,7 @@ const LoveLetter = () => {
                 aria-label={`Close ${letter.name}'s letter`}
                 onClick={() => handleCloseLetter(letter.id)}
               >
-                Close {letter.name}'s letter
+                收起 {letter.name} 的便签
               </button>
               <p>{letter.msg}</p>
               <cite>{letter.name}</cite>

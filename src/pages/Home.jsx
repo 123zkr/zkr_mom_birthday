@@ -140,7 +140,7 @@ const Home = () => {
                 <div className="mail flex items-center justify-center gap-2 md:text-[1rem] text-sm">
                   <MailHeartIcon />
                   <span>
-                    <span className="btn-prefix">Click Here </span>{person.name}
+                    <span className="btn-prefix">点我拆开 · </span>{person.name}
                   </span>
                 </div>
               </button>
@@ -148,7 +148,7 @@ const Home = () => {
                 <Link to="/love-letter" aria-label={home.notesButton} className="flex items-center gap-2 md:text-[1rem] text-sm">
                   <EnvelopeIcon />
                   <span>
-                    <span className="btn-prefix">From </span>{sender.name}
+                    <span className="btn-prefix">来自 </span>{sender.name}
                   </span>
                 </Link>
               </div>

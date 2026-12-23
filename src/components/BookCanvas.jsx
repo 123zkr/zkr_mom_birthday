@@ -79,7 +79,7 @@ const BookCanvas = ({ active, setActive }) => {
 
           {/* Cover content */}
           <div className="cover-text-wrapper">
-            <span className="cover-eyebrow">A LITTLE BOOK OF MEMORIES</span>
+            <span className="cover-eyebrow">献给最爱的妈妈 · 时光手账</span>
 
             <h4 className="username">
               {bigLetter.coverTo}

@@ -1,21 +1,6 @@
 /**
  * ============================================================================
- *  siteData.js — the only file you need to edit to personalise this website.
- * ============================================================================
- *
- *  Change the names, date, photos, letters, memories and wishes below.
- *  Layout, colours, stickers and animation timings are fixed in the components,
- *  so you do not need to touch them unless you want to redesign something.
- *
- *  Quick checklist when reusing this for someone else:
- *   1. Update `person` and `sender`.
- *   2. Replace the photo in `src/assets/orihime.jpg` (or change `person.photo`).
- *   3. Rewrite `littleLetter`, `bigLetter` and `loveNotes`.
- *   4. Edit `memories`, `timeline`, `reasons` and `wishes`.
- *   5. Optionally change `scrapbook.title` and `scrapbook.intro`.
- *
- *  Sticker / paper artwork lives in `public/stickers/`. If you replace those
- *  files, keep the same filenames and nothing else needs to change.
+ *  siteData.js — 只需要修改这一个文件，即可完成所有个性化内容定制！
  * ============================================================================
  */
 
@@ -25,223 +10,223 @@ import heartLetter from '../assets/heart_letter.png';
 import mewmew from '../assets/mewmew.gif';
 
 /* ---------------------------------------------------------------------------
- * 1. The people
+ * 1. 主角与送礼人信息
  * ------------------------------------------------------------------------ */
 
 export const person = {
-  name: 'Trisha',
-  shortName: 'Trish',
-  age: 18,
-  birthday: '19 November',
+  name: '妈妈',
+  shortName: '亲爱的妈妈',
+  age: '',
+  birthday: '生日快乐',
   photo: portrait,
-  photoAlt: 'A portrait of Trisha',
+  photoAlt: '亲爱的妈妈',
 };
 
 export const sender = {
-  name: 'Rexon',
-  signature: 'Your Best Friend, Rexon',
+  name: '儿子',
+  signature: '永远爱您的儿子',
 };
 
 /* ---------------------------------------------------------------------------
- * 2. The little letter (the small animated envelope on the home page)
+ * 2. 首页小信封（点击右下角小信封可拆开）
  * ------------------------------------------------------------------------ */
 
 export const littleLetter = {
-  from: 'Rajib',
-  date: '19 · 11 · 2026',
-  greeting: `My dearest ${person.name},`,
+  from: '儿子',
+  date: '致妈妈',
+  greeting: '妈：',
   paragraphs: [
-    'Happy 18th birthday! I hope this little letter finds you smiling in that way that makes every room feel warmer.',
-    'Thank you for being the softest, bravest, most ridiculous part of my days. You turn ordinary moments into stories I want to keep forever.',
-    'May this year be gentle with your heart, loud with your laughter, and full of every little thing you quietly wish for.',
+    '祝您生日快乐！平时不太会用手机做这些，专门弄了个小网页送给您。',
+    '这些年家里大大小小的事您一直没少操心，辛苦了。',
+    '新的一岁，没别的盼头，就希望您身体健康、睡觉踏实，平时少操点心，天天顺顺利利、开开心心的！',
   ],
-  closing: 'Always in your corner,',
-  signature: 'Rajib',
+  closing: '祝您一切都好，',
+  signature: '儿子',
   stamp,
 };
 
 /* ---------------------------------------------------------------------------
- * 3. The big fold-out letter (opened with “Click Here …”)
+ * 3. 3D 折叠笔记本长信（点击首页“点我拆开”按钮打开）
  * ------------------------------------------------------------------------ */
 
 export const bigLetter = {
-  coverTo: `Dear ${person.name}`,
-  coverTitle: 'Happy Birthday!',
-  coverSubtitle: 'A purr-fect message just for you... 💌',
-  heading: 'To You!',
+  coverTo: '亲爱的妈妈',
+  coverTitle: '生日快乐！',
+  coverSubtitle: '儿子给您准备的小礼物 💌',
+  heading: '妈，生日快乐：',
   paragraphs: [
-    `Happy Birthday, ${person.name} ❤️`,
-    'From the moment we met, something in my life shifted — like the universe quietly guiding me toward someone meant for me. You brought warmth into the parts of me I didn’t even know were cold, and you expanded my days with a dimension I can only call my own.',
-    'On your birthday, I just want you to know this: I want you with me in every chapter, every storm, every sunshine, every tomorrow. No matter what comes, I’ll be on your side — always. I’ll choose you, protect you, stand with you, and love you in ways that remind you you’re never alone.',
-    'You’re not just another year older today… you’re the reason my life feels softer, brighter, and endlessly worth living. Happy Birthday.',
+    '妈，祝您生日快乐！',
+    '平时面对面说话或者打电话，很多话也不太好意思讲。其实这些年您为家里、为我操了多少心，我心里都清楚，也一直记着。',
+    '现在我也长大了，家里有什么事不用您一个人硬扛，有事多跟我商量。平时在家里注意休息，别太累着自己，身体才是最重要的。',
+    '天气好的时候多出去散散步、逛逛街，或者约朋友出去转转、散散心，怎么舒服怎么来。希望您往后的日子平平安安、少些烦心事，每天都高高兴兴的！',
   ],
   signature: sender.signature,
 };
 
 /* ---------------------------------------------------------------------------
- * 4. The floating notes page
+ * 4. 可拖拽温馨便签页（点击首页“来自 儿子”按钮进入，便签可用手指拖动）
  * ------------------------------------------------------------------------ */
 
 export const loveNotes = [
-  'Wish you the happiest birthday',
-  'One picture from you can change my whole day, my whole mood, my whole heartbeat.',
-  'Even through screens and pixels, your laugh reaches me like sunlight through a window — warm, real, and impossible to forget.',
-  'Every notification from you feels like a heartbeat whispering, I’m here, and I love you.',
-  'Our messages might travel through wires, but every word you send lands straight in my heart.',
-  'Ever since we met, my heart knew where it wanted to stay — with you, in every soft moment, every smile, every quiet piece of forever.',
-  'You turned an ordinary day into a memory my heart refuses to forget. Since then, every moment with you has felt softer, brighter, and filled with a kind of peace only you bring.',
-  'Since our first conversation, you’ve been the quiet spark that changed my world, turning ordinary days into moments that feel beautifully meant to be.',
+  '妈，生日快乐！天天都要开心呀！',
+  '平时别太累着自己，注意多休息。',
+  '家里有事多跟我说，不用自己一个人扛。',
+  '新的一岁，少操点心，多顾着自己一点！',
+  '不管忙不忙，记得按时休息、保重身体。',
+  '祝妈妈身体健康、睡眠踏实、事事顺心！',
+  '有空多出去走走散散心，心情好最重要。',
+  '谢谢您一直以来的关心和支持，妈辛苦了！',
 ];
 
 /* ---------------------------------------------------------------------------
- * 5. Home page labels
+ * 5. 首页按钮与标签文案
  * ------------------------------------------------------------------------ */
 
 export const home = {
-  greeting: `Dear ${person.name}`,
+  greeting: '亲爱的妈妈',
   date: person.birthday,
-  letterButton: `Click Here ${person.name}`,
-  notesButton: `From ${sender.name}`,
-  scrapbookLabel: 'Our Scrapbook',
+  letterButton: '点我拆开 妈妈',
+  notesButton: '来自 儿子',
+  scrapbookLabel: '时光手账',
 };
 
 /* ---------------------------------------------------------------------------
- * 6. Scrapbook: memories
+ * 6. 手账页：珍贵回忆照片墙（可替换成你们的真实家庭照片）
  * ------------------------------------------------------------------------ */
 
 export const memories = [
   {
-    title: 'The first hello',
-    date: 'Where it all began',
-    caption: 'A simple hello that quietly turned into the best part of my days.',
+    title: '最温暖的笑容',
+    date: '记忆里的光',
+    caption: '只要看到您笑起来，家里所有的疲惫都会瞬间消散。',
     image: person.photo,
     imageAlt: person.photoAlt,
     imageFit: 'cover',
   },
   {
-    title: 'Late-night talks',
-    date: '2 a.m. club',
-    caption: 'Conversations that never felt long enough, even when the sun came up.',
+    title: '永远的港湾',
+    date: '家的味道',
+    caption: '不管在外面多忙多累，想到家里有您留的一盏灯，就觉得特别安心。',
     image: mewmew,
-    imageAlt: 'A tiny cat holding a heart',
+    imageAlt: '捧着爱心的可爱小猫',
     imageFit: 'contain',
   },
   {
-    title: 'You + me',
-    date: 'Our favourite equation',
-    caption: 'Two little cats, one very big feeling. It has always been us.',
+    title: '说不出口的爱',
+    date: '藏在行动里',
+    caption: '儿子嘴上不常说想您，但心里一直最惦记您的冷暖和健康。',
     image: '/stickers/cat-hugging.webp',
-    imageAlt: 'Two kittens hugging',
+    imageAlt: '两只拥抱的小猫',
     imageFit: 'contain',
   },
   {
-    title: 'Flowers for you',
-    date: 'Just because',
-    caption: 'A tiny bouquet for the girl who makes absolutely everything bloom.',
+    title: '送给您的鲜花',
+    date: '今天是您的节日',
+    caption: '祝最爱的妈妈，今天以及往后的每一天，都像鲜花一样明媚好看。',
     image: '/stickers/sticker-3.webp',
-    imageAlt: 'Pressed flower bouquet sticker',
+    imageAlt: '干花花束贴纸',
     imageFit: 'contain',
   },
   {
-    title: 'The little things',
-    date: 'Kept on purpose',
-    caption: 'Songs, screenshots, inside jokes, and moments I kept because they were ours.',
+    title: '生活里的小确幸',
+    date: '用心收藏',
+    caption: '一起吃饭聊天的晚上、随手拍下的瞬间，都是我最珍贵的回忆。',
     image: heartLetter,
-    imageAlt: 'A fabric heart with a stitched arrow',
+    imageAlt: '缝着爱心的布艺信封',
     imageFit: 'cover',
   },
   {
-    title: 'Your main-character era',
-    date: `Turning ${person.age}`,
-    caption: 'Glasses on, peace sign up, absolutely unstoppable. The world is yours.',
+    title: '永远年轻漂亮',
+    date: '自信又优雅',
+    caption: '戴上墨镜，您就是最时髦的妈妈！愿您永远保持这份好心情。',
     image: '/stickers/cat-glasses.webp',
-    imageAlt: 'A cat wearing glasses and a bow',
+    imageAlt: '戴着墨镜的可爱猫咪',
     imageFit: 'contain',
   },
 ];
 
 /* ---------------------------------------------------------------------------
- * 7. Scrapbook: timeline
+ * 7. 手账页：时光轴
  * ------------------------------------------------------------------------ */
 
 export const timeline = [
   {
-    date: 'Day one',
-    title: 'The first hello',
-    text: 'One message. No idea that it would become the start of something I would want to remember forever.',
+    date: '小时候',
+    title: '您牵着我的手长大',
+    text: '从学走路、背书包到慢慢长高，您总是耐心又温柔地陪在我身旁。',
   },
   {
-    date: 'Soon after',
-    title: 'The first real laugh',
-    text: 'The kind of laugh that makes you forget what you were worried about. I knew I wanted more of that sound.',
+    date: '求学与成长',
+    title: '无数次温暖的叮嘱',
+    text: '“多穿点衣服”、“按时吃饭”、“早点休息”——以前嫌唠叨，现在才知道每一句都是牵挂。',
   },
   {
-    date: 'Somewhere in between',
-    title: 'The late-night calls',
-    text: 'Sleepy voices, silly stories, and promises to talk tomorrow. Somehow, midnight became my favourite time zone.',
+    date: '长大以后',
+    title: '换我成为您的依靠',
+    text: '虽然不能时时刻刻守在身边，但我会努力让您安心、让您为我感到骄傲。',
   },
   {
-    date: 'A favourite chapter',
-    title: 'The first “I love you”',
-    text: 'Three little words that made the whole world feel quieter, warmer, and a lot more like home.',
+    date: '每一天',
+    title: '最想说的一句话',
+    text: '妈，谢谢您一直这么疼我，您真的辛苦了，儿子永远爱您。',
   },
   {
-    date: person.birthday,
-    title: `Today — your ${person.age}th birthday`,
-    text: 'And here we are: celebrating you, the person who made all of these little moments add up to something beautiful.',
+    date: '今天',
+    title: '祝妈妈生日快乐！',
+    text: '今天不谈琐事，只愿您舒舒服服、开开心心地度过属于自己的快乐一天。',
     highlight: true,
   },
 ];
 
 /* ---------------------------------------------------------------------------
- * 8. Scrapbook: reasons + wish jar
+ * 8. 手账页：翻卡理由 + 生日许愿瓶
  * ------------------------------------------------------------------------ */
 
 export const reasons = [
   {
-    front: 'Your smile',
-    back: 'It arrives before you even say a word — and somehow fixes the whole day.',
+    front: '您的笑容',
+    back: '您笑起来的时候，整个家都跟着亮了起来，是我最想守护的画面。',
   },
   {
-    front: 'Your laugh',
-    back: 'Loud, ridiculous, contagious. My favourite sound in any room.',
+    front: '您的细心',
+    back: '生活里很多我没注意到的细节，您总是提前帮我想到、安排妥当。',
   },
   {
-    front: 'Your kindness',
-    back: 'You notice the little things people need before they even ask.',
+    front: '您的善良',
+    back: '您总是细心地替身边人着想，教会了我怎么去真诚、温柔地待人。',
   },
   {
-    front: 'Your strength',
-    back: 'You keep going, keep growing, keep becoming — and you make it look beautiful.',
+    front: '您的坚韧',
+    back: '遇到再难的事，您也总是乐观面对、撑起半边天，是我最佩服的榜样。',
   },
   {
-    front: 'Your presence',
-    back: 'Everything feels calmer, softer, and a little more like home when you are around.',
+    front: '您的陪伴',
+    back: '只要有您在的地方，不管房子大不大，那就是我心里最温暖的“家”。',
   },
   {
-    front: 'Your dreams',
-    back: 'The way you light up when you talk about them is proof that the future is lucky to have you.',
+    front: '您的快乐',
+    back: '希望您以后多留点时间给自己——逛逛街、散散步、旅旅游，怎么开心怎么来。',
   },
 ];
 
 export const wishes = [
-  'A year full of soft mornings, good coffee, and zero skipped desserts.',
-  'The courage to chase the things that make your eyes light up.',
-  'People who love you loudly, exactly as you are.',
-  'A hundred tiny moments that make you feel ridiculously lucky.',
-  'Every door you knock on opening into something better than you imagined.',
-  'A life that feels as beautiful as the way you make other people feel.',
-  'More laughter than your ribs can handle, and someone always there to catch you.',
-  'A front-row seat to every dream you have been quietly working toward.',
+  '愿妈妈新的一岁身体健康、精神饱满、睡得安稳。',
+  '愿所有烦恼都绕道而行，每天都有让您开怀大笑的好事发生。',
+  '愿您永远心态年轻、优雅从容，开开心心过好每一天。',
+  '愿我们一家人平平安安、团团圆圆，有更多一起出门旅行的快乐时光。',
+  '愿岁月格外偏爱您，少留风霜，只留温柔与欢喜。',
+  '愿您心底默默许下的每一个小心愿，都能悄悄实现。',
+  '愿您少为家里琐事操心，有更多时间享受阳光和好风景。',
+  '愿您永远被家人宠爱着，岁岁年年都像今天一样幸福。',
 ];
 
 /* ---------------------------------------------------------------------------
- * 9. Scrapbook: page copy
+ * 9. 手账页：标题与页脚文案
  * ------------------------------------------------------------------------ */
 
 export const scrapbook = {
-  title: 'Our Scrapbook',
+  title: '妈妈的时光手账',
   intro:
-    'Some people are made of moments. This is a handful of mine with you — the memories, the tiny milestones, the wishes, and the stickers I could not resist.',
-  footer: 'Made with love, a little bit of code, and far too many stickers.',
+    '有些爱藏在日复一日的烟火气里。这本小小的电子手账，是儿子为您准备的心意——里面有我们的回忆、平时不好意思当面说的话，还有装满一瓶子的生日祝福。',
+  footer: '儿子用爱与代码为您制作 · 祝妈妈永远快乐健康',
 };
