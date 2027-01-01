@@ -380,7 +380,7 @@ body {
     height: 100px;
     background-color: var(--color-text-pink);
     /* A soft paper texture keeps the small rotating text from looking flat. */
-    background-image: url('/stickers/paper-light.webp'), radial-gradient(circle at 32% 28%, rgba(255, 255, 255, 0.65), transparent 62%);
+    background-image: url('./stickers/paper-light.webp'), radial-gradient(circle at 32% 28%, rgba(255, 255, 255, 0.65), transparent 62%);
     background-size: cover;
     background-blend-mode: multiply;
     border-radius: 50%;

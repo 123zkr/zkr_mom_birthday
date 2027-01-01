@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import './App.css'
 import './LoveLetter.css'
 import './BookCanvas.css'
-import { createBrowserRouter, createRoutesFromElements, Route, RouterProvider } from 'react-router'
+import { createHashRouter, createRoutesFromElements, Route, RouterProvider } from 'react-router'
 import Layout from './layout/Layout'
 import Home from './pages/Home'
 import LoveLetter from './pages/LoveLetter'
@@ -17,7 +17,7 @@ const OPENING_TIMINGS = {
   hideLoaderAtMs: 9000,
 }
 
-const router = createBrowserRouter(createRoutesFromElements(
+const router = createHashRouter(createRoutesFromElements(
   <Route path='/' element={<Layout />}>
     <Route index element={<Home />} />
     <Route path='love-letter' element={<LoveLetter />} />

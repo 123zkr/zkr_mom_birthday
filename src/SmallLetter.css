@@ -62,7 +62,7 @@
     position: absolute;
     inset: 0;
     z-index: 0;
-    background: url('/stickers/paper-light.webp') center / cover no-repeat;
+    background: url('./stickers/paper-light.webp') center / cover no-repeat;
     mix-blend-mode: multiply;
     opacity: 0.3;
     pointer-events: none;
@@ -76,7 +76,7 @@
     bottom: 4px;
     width: 44px;
     height: 44px;
-    background: url('/stickers/sticker-3.webp') center / contain no-repeat;
+    background: url('./stickers/sticker-3.webp') center / contain no-repeat;
     opacity: 0.7;
     transform: rotate(-12deg);
     pointer-events: none;

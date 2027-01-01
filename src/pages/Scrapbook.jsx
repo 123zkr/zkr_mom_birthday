@@ -9,44 +9,44 @@ import '../Scrapbook.css'
  * ------------------------------------------------------------------------ */
 
 const TAPE = [
-  '/stickers/tape-1.webp',
-  '/stickers/tape-2.webp',
-  '/stickers/tape-3.webp',
-  '/stickers/tape-4.webp',
-  '/stickers/tape-5.webp',
-  '/stickers/tape-6.webp',
-  '/stickers/tape-7.webp',
+  './stickers/tape-1.webp',
+  './stickers/tape-2.webp',
+  './stickers/tape-3.webp',
+  './stickers/tape-4.webp',
+  './stickers/tape-5.webp',
+  './stickers/tape-6.webp',
+  './stickers/tape-7.webp',
 ]
 
 const MEMORY_STICKERS = [
-  '/stickers/sticker-4.webp',
-  '/stickers/sticker-2.webp',
-  '/stickers/sticker-1.webp',
-  '/stickers/sticker-5.webp',
-  '/stickers/sticker-6.webp',
-  '/stickers/sticker-3.webp',
+  './stickers/sticker-4.webp',
+  './stickers/sticker-2.webp',
+  './stickers/sticker-1.webp',
+  './stickers/sticker-5.webp',
+  './stickers/sticker-6.webp',
+  './stickers/sticker-3.webp',
 ]
 
 const TIMELINE_STICKERS = [
-  '/stickers/sticker-6.webp',
-  '/stickers/sticker-5.webp',
-  '/stickers/sticker-2.webp',
-  '/stickers/sticker-4.webp',
-  '/stickers/sticker-1.webp',
+  './stickers/sticker-6.webp',
+  './stickers/sticker-5.webp',
+  './stickers/sticker-2.webp',
+  './stickers/sticker-4.webp',
+  './stickers/sticker-1.webp',
 ]
 
 const MEMORY_ROTATIONS = [-3, 2.4, -1.6, 3, -2.2, 1.8]
 const STICKER_ROTATIONS = [-6, 4, -3, 6, -5, 3, -2, 5]
 
 const STICKER_WALL = [
-  { src: '/stickers/sticker-1.webp', caption: '送给您一朵红玫瑰' },
-  { src: '/stickers/sticker-2.webp', caption: '闪闪发光的金星星' },
-  { src: '/stickers/sticker-3.webp', caption: '永不凋谢的干花束' },
-  { src: '/stickers/sticker-4.webp', caption: '折一颗爱心送给您' },
-  { src: '/stickers/sticker-5.webp', caption: '自由飞舞的蓝蝴蝶' },
-  { src: '/stickers/sticker-6.webp', caption: '温柔宁静的薰衣草' },
-  { src: '/stickers/cat-hugging.webp', caption: '温暖的大大拥抱' },
-  { src: '/stickers/cat-glasses.webp', caption: '永远可爱又时髦的妈妈' },
+  { src: './stickers/sticker-1.webp', caption: '送给您一朵红玫瑰' },
+  { src: './stickers/sticker-2.webp', caption: '闪闪发光的金星星' },
+  { src: './stickers/sticker-3.webp', caption: '永不凋谢的干花束' },
+  { src: './stickers/sticker-4.webp', caption: '折一颗爱心送给您' },
+  { src: './stickers/sticker-5.webp', caption: '自由飞舞的蓝蝴蝶' },
+  { src: './stickers/sticker-6.webp', caption: '温柔宁静的薰衣草' },
+  { src: './stickers/cat-hugging.webp', caption: '温暖的大大拥抱' },
+  { src: './stickers/cat-glasses.webp', caption: '永远可爱又时髦的妈妈' },
 ]
 
 const NAV_ITEMS = [
